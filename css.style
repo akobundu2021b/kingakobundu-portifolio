@@ -1,0 +1,17 @@
+/* selector{
+    property: value;
+} */
+h1{
+    color: green;
+    text-align: center;
+    boarder: 6px dashed bue;
+}
+p{
+    color:red;
+}
+p{
+    color: brown;
+}
+h2{
+    color:pink;
+}

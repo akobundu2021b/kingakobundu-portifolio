@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <bun topping="sesame">
+        <tomato>
+            <cheese></cheese>
+        </tomato>
+        <lettuce>
+            <sauce>
+                <meat></meat>
+            </sauce>
+        </lettuce>
+    </bun>
+    </head>
+</html>

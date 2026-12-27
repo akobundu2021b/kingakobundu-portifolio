@@ -1,0 +1,23 @@
+/* selector{
+    property: value;
+} */
+  body {
+    background-image: url(image.jpy.jpg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+ 
+h1{
+    color: green;
+    text-align: center;
+    boarder: 6px dashed bue;
+}
+p{
+    color:red;
+}
+p{
+    color: brown;
+}
+h2{
+    color:pink;
